@@ -3,17 +3,17 @@
 //Assignment 1 - Classroom Assignment: Odd or Even
 
 
-function isOddOrEven(numbers){
+function isOddOrEven(numbers) {
 
-    if(numbers%2==0){
+    if (numbers % 2 === 0) {
 
-        console.log("Even");
+        console.log(numbers, ":is Even number ");
 
     }
 
-    else{
+    else {
 
-        console.log("odd");
+        console.log(numbers, ":is odd number");
     }
 }
 
@@ -26,80 +26,89 @@ isOddOrEven(3);
 
 //Assignment 2 - Classroom Assignment: Number Type
 
-function numberType(number){
-
-    number=2;
-    number=-1;
-    number=0;
+function numberType(number) {
 
 
-    if(number>0){
+    if (number > 0) {
 
-console.log("Positive Number");
+        console.log(number, ": is Positive Number");
 
-    }else if(number<0){
+    } else if (number < 0) {
 
-    console.log("Negative Number");    
-} 
+        console.log(number, ": is Negative Number");
+    }
 
-else
-
-    {
-console.log("neutral Number"); 
+    else {
+        console.log(number, ": is neutral Number");
 
     }
 
 }
 
 
-numberType();
+numberType(2);
+numberType(-1);
+numberType(0);
 
 //Assignment 3 - Classroom Assignment: Conditional Statements
 
 
-function launchBrowser(browserName){
+function launchBrowser(browserName) {
 
 
-    if(browserName==="chrome"){
+    if (browserName === "chrome browser") {
 
-console.log("Chrome Browser");
+        console.log("Chrome Browser is launched");
 
-    }else{
+    } else if (browserName === "Firefox browser") {
 
-    console.log("Firefox Browser");    
+        console.log("Firefox Browser is launched");
+
+    }
+
+    else if (browserName === "safari browser") {
+
+        console.log("Safari Browser is launched");
+    }
+
+    else {
+
+        console.log("Other Browser is launched");
+    }
+
 }
 
-}
+launchBrowser("chrome browser");
+launchBrowser("Firefox browser");
+launchBrowser("safari browser");
+launchBrowser("other browser");
 
-launchBrowser("chrome");
+function runTests(testType) {
 
-function runTests(testType)
+    switch (testType) {
+        case "smoke":
 
-{
+            console.log("Running smoke Testing");
+            break;
 
-    switch(testType)
+        case "sanity":
 
-    {
-case "smoke":
+            console.log("Running sanity Testing");
+            break;
+        case "regression":
 
-console.log("Running smoke Testing");
-break;
+            console.log("Running regression Testing");
+            break;
 
-case "sanity":
+        default:
 
-console.log("Running sanity Testing");
-break;
-case "regression":
-
-console.log("Running regression Testing");
-break;
-
-default :
-
-console.log("Running smoke Testing");
+            console.log("Running smoke Testing");
     }
 
 
 }
 
+runTests("smoke");
+runTests("regression");
 runTests("sanity");
+runTests("function");
